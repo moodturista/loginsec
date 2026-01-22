@@ -1,0 +1,143 @@
+.productos {
+    padding: 80px 5%;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.subtitulo {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.producto-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.producto-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.producto-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.info {
+    padding: 20px;
+}
+
+.info h3 {
+    margin-top: 0;
+    color: #1a1a1a;
+}
+
+.nivel {
+    display: inline-block;
+    margin-top: 15px;
+    background: #1a1a1a;
+    color: #d4af37; /* Dorado */
+    padding: 5px 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    border-radius: 20px;
+}
+/* --- SERVICIOS --- */
+.servicios {
+    padding: 100px 5%;
+    background: #f9f9f9;
+    text-align: center;
+}
+
+.contenedor-servicios {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.servicio-item {
+    background: white;
+    padding: 40px;
+    width: 250px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border-top: 4px solid #d4af37; /* Detalle en dorado */
+}
+
+/* --- TABLA DE NIVELES (La que querías con cuadrícula) --- */
+.niveles {
+    padding: 80px 5%;
+    background: white;
+    text-align: center;
+}
+
+.tabla-container {
+    overflow-x: auto;
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    border: 2px solid #1a1a1a; /* Cuadrícula marcada */
+}
+
+th, td {
+    border: 1px solid #ddd; /* Líneas internas */
+    padding: 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #1a1a1a;
+    color: #d4af37;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2; /* Filas alternas para lectura */
+}
+
+/* --- FOOTER --- */
+.footer {
+    background: #0a0a0a;
+    color: white;
+    padding: 50px 5% 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333;
+    padding-bottom: 30px;
+}
+
+.footer-redes a {
+    color: #d4af37;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.8rem;
+    color: #666;
+}
